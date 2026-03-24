@@ -1,0 +1,56 @@
+教室冲突检测系统 - 离线部署包文件清单
+============================================================
+
+【核心程序文件】
+run_optimized.py              - 主程序入口
+config.json                   - 默认配置文件
+requirements.txt              - Python依赖列表
+
+【程序模块目录】
+conflict_detection/           - 核心程序模块
+    __init__.py
+    analyzer.py              - 音频分析器V1
+    analyzer_v2.py           - 音频分析器V2（高精度）
+    capture.py               - 音视频采集模块
+    config.py                - 配置管理
+    logger.py                - 日志系统
+    main.py                  - 主程序逻辑
+    output.py                - 输出和UI模块
+    README.md                - 模块说明
+
+【启动脚本】
+一键启动.bat                 - 推荐使用的一键启动脚本（带中文界面）
+start.bat                    - 标准启动脚本
+
+【安装脚本】
+install_dependencies.bat     - 在线安装依赖（需要网络）
+install_offline.bat          - 离线安装依赖（需要packages目录）
+download_packages.py         - 下载离线安装包工具
+
+【工具脚本】
+fix_speech_recognition.py    - 语音识别修复工具
+
+【说明文档】
+README.md                    - 快速入门指南
+部署说明.md                  - 详细部署文档
+文件清单.txt                 - 本文件
+
+============================================================
+【部署步骤】
+
+1. 确保目标电脑已安装Python 3.8+
+2. 安装依赖：
+   - 有网络：运行 install_dependencies.bat
+   - 无网络：先运行 download_packages.py 生成packages目录，
+            然后复制到内网运行 install_offline.bat
+3. 启动程序：运行 一键启动.bat
+
+============================================================
+【注意事项】
+
+- 首次运行需要下载Whisper模型（约139MB），建议在有网络环境
+  下首次运行，或预先将模型文件复制到目标电脑
+- 模型缓存位置：C:\Users\<用户名>\.cache\whisper\
+- 如果需要完全离线部署，请提前下载模型文件
+
+============================================================

@@ -1,0 +1,21 @@
+# 教室冲突检测系统 - 依赖列表
+# 安装命令: pip install -r requirements.txt
+
+# 核心依赖
+numpy>=1.21.0
+opencv-python>=4.5.0
+pyaudio>=0.2.11
+
+# 语音识别
+openai-whisper>=20230314
+
+# 繁简转换（可选但推荐）
+opencc-python-reimplemented>=0.1.7
+
+# 系统监控（可选）
+psutil>=5.8.0
+
+# 注意：pyaudio需要系统级依赖
+# Windows: 需要安装PyAudio wheel文件
+# 如果pip安装失败，从 https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio 下载对应版本的whl文件
+# 例如: pip install PyAudio-0.2.11-cp39-cp39-win_amd64.whl
